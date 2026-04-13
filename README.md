@@ -1,1 +1,1 @@
-# agent-harness-phase5-acceptance
+Disposable acceptance repository for Agent Harness Phase 5.
