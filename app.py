@@ -1,2 +1,2 @@
 def render_message():
-    return "hello"
+    return "hello from harness"
